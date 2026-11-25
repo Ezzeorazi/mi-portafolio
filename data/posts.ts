@@ -1163,6 +1163,32 @@ const posts: Post[] = [
       },
     ],
   },
+  {
+    id: 57,
+    slug: 'noticias-tech-2026-11-25',
+    image: 'images/blog/noticias-tech-2026-11-25.svg',
+    title: "Resumen Semanal Tech: 1Password, Ejercicio y más (25/11/2026)",
+    category: 'Noticias',
+    description: "Tu dosis semanal de tecnología con Ezequiel Orazi. Analizo el hackeo a 1Password, la ciencia detrás del ejercicio en el estudio y más noticias clave.",
+    date: 'Publicado el 25 de noviembre de 2026',
+    ReadingTime: '7 min de lectura',
+    publishedISO: '2026-11-25',
+    content: 'blog/noticias-tech-2026-11-25.html',
+    faq: [
+      {
+        q: "¿Qué datos de 1Password fueron comprometidos en el hackeo?",
+        a: "1Password confirmó el acceso no autorizado a sus servidores y el robo de algunos datos de usuarios. Sin embargo, las bóvedas donde se almacenan las contraseñas cifradas no fueron afectadas.",
+      },
+      {
+        q: "¿El ejercicio de 15 minutos realmente ayuda a estudiar mejor, según la ciencia?",
+        a: "Un estudio reciente indica que la idea de que 15 minutos de ejercicio moderado mejoran inmediatamente el rendimiento académico no es tan sencilla como se creía. Los beneficios cognitivos del ejercicio son más complejos y no siempre instantáneos.",
+      },
+      {
+        q: "¿Qué sucedió con la detonación del Ejército de EE. UU. en Iowa?",
+        a: "El Ejército de EE. UU. realizó una detonación controlada de más de 9,700 libras de azida de plomo en la Planta de Municiones del Ejército de Iowa para evitar una posible explosión espontánea. La EPA reportó 'cero' plomo en el aire tras el evento.",
+      },
+    ],
+  },
 ];
 
 export default posts;
