@@ -1189,6 +1189,32 @@ const posts: Post[] = [
       },
     ],
   },
+  {
+    id: 58,
+    slug: 'noticias-tech-2026-12-03',
+    image: 'images/blog/noticias-tech-2026-12-03.svg',
+    title: "Resumen semanal de tecnología: novedades y análisis técnico",
+    category: 'Noticias',
+    description: "Repaso semanal de tecnología por Ezequiel Orazi: hardware, IA, mercado móvil, vivienda e innovación web con análisis técnico y criterio real.",
+    date: 'Publicado el 3 de diciembre de 2026',
+    ReadingTime: '6 min de lectura',
+    publishedISO: '2026-12-03',
+    content: 'blog/noticias-tech-2026-12-03.html',
+    faq: [
+      {
+        q: "¿Qué precio tiene el mando 8BitDo Ultimate 2C en la oferta de PcComponentes?",
+        a: "El mando 8BitDo Ultimate 2C bajó su precio hasta los 26,99 euros en PcComponentes, posicionandose como una excelente alternativa frente a otras opciones del mercado.",
+      },
+      {
+        q: "¿Qué es CazaMolinos y cómo funciona?",
+        a: "CazaMolinos es una aplicación web gratuita creada para identificar aerogeneradores que vemos en el campo durante los viajes por carretera, funcionando de manera similar a un reconocedor de canciones.",
+      },
+      {
+        q: "¿Qué empresas firmaron el llamado para actualizar el cifrado ante la inteligencia artificial?",
+        a: "La declaración conjunta fue emitida por una alianza de gigantes tecnológicos que incluye a Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle.",
+      },
+    ],
+  },
 ];
 
 export default posts;
