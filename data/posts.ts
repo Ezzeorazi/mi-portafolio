@@ -1215,6 +1215,32 @@ const posts: Post[] = [
       },
     ],
   },
+  {
+    id: 59,
+    slug: 'noticias-tech-2026-12-10',
+    image: 'images/blog/noticias-tech-2026-12-10.svg',
+    title: "Resumen tech semanal: Cloud en Europa, IA y más",
+    category: 'Noticias',
+    description: "Analizo las noticias de tecnología de la semana: la nube en Europa, el dominio de la IA, parches en Cyberpunk 2077 y más novedades del sector.",
+    date: 'Publicado el 10 de diciembre de 2026',
+    ReadingTime: '6 min de lectura',
+    publishedISO: '2026-12-10',
+    content: 'blog/noticias-tech-2026-12-10.html',
+    faq: [
+      {
+        q: "¿Qué mejoras trae el parche 2.51 de Cyberpunk 2077?",
+        a: "La actualización incluye más de setenta modificaciones que ajustan el sistema de combate con dos armas, corrigen misiones y optimizan el rendimiento para la consola Nintendo Switch 2.",
+      },
+      {
+        q: "¿Por qué se retiró Untitled Goose Game de la tienda de Xbox?",
+        a: "El estudio House House decidió deslistar el juego para alinearse con el movimiento BDS, que mantiene un boicot contra Microsoft debido a sus vínculos con Israel y su ejército.",
+      },
+      {
+        q: "¿Qué aplicaciones lideraron las descargas en la App Store de Apple este año?",
+        a: "ChatGPT y Gemini lograron destronar a servicios tradicionales como WhatsApp y TikTok, alcanzando el liderazgo en descargas en el iPhone impulsadas por el auge de la inteligencia artificial.",
+      },
+    ],
+  },
 ];
 
 export default posts;
