@@ -1241,6 +1241,32 @@ const posts: Post[] = [
       },
     ],
   },
+  {
+    id: 60,
+    slug: 'noticias-tech-2026-12-16',
+    image: 'images/blog/noticias-tech-2026-12-16.svg',
+    title: "Resumen tech semanal: IA, asistentes y conducción autónoma",
+    category: 'Noticias',
+    description: "Analizo las noticias tech de la semana: la app de Amazon Photos con Alexa, el FSD en Europa, Sam Altman y Adobe.",
+    date: 'Publicado el 16 de diciembre de 2026',
+    ReadingTime: '5 min de lectura',
+    publishedISO: '2026-12-16',
+    content: 'blog/noticias-tech-2026-12-16.html',
+    faq: [
+      {
+        q: "¿Qué cambios trae Amazon Photos con la llegada de Alexa?",
+        a: "Amazon integró el asistente Alexa en su aplicación móvil para permitir la búsqueda de imágenes específicas mediante comandos de voz, evitando la necesidad de buscar y ordenar archivos de forma manual.",
+      },
+      {
+        q: "¿Por qué se renombró el sistema de Tesla en Europa?",
+        a: "La Unión Europea aprobó el sistema bajo el nombre de Tesla Assisted Driving porque requiere obligatoriamente la supervisión constante de un humano, descartando que el vehículo se conduzca por sí mismo.",
+      },
+      {
+        q: "¿Qué medida adoptó Adobe en Photoshop y Lightroom respecto a la inteligencia artificial?",
+        a: "Adobe confirmaró la incorporación de una opción para desactivar y ocultar las funciones de inteligencia artificial generativa en Creative Cloud debido a las peticiones de los usuarios.",
+      },
+    ],
+  },
 ];
 
 export default posts;
