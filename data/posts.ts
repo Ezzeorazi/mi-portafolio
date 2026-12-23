@@ -1267,6 +1267,32 @@ const posts: Post[] = [
       },
     ],
   },
+  {
+    id: 61,
+    slug: 'noticias-tech-2026-12-23',
+    image: 'images/blog/noticias-tech-2026-12-23.svg',
+    title: "Resumen Tech: IA, Ciberseguridad y Nuevos Dispositivos",
+    category: 'Noticias',
+    description: "Mi análisis de las noticias tech de la semana: IA, ciberataques, expansión de marcas y tecnología en tu hogar.",
+    date: 'Publicado el 23 de diciembre de 2026',
+    ReadingTime: '6 min de lectura',
+    publishedISO: '2026-12-23',
+    content: 'blog/noticias-tech-2026-12-23.html',
+    faq: [
+      {
+        q: "¿Qué tipo de entidades sufrieron ciberataques recientes en España?",
+        a: "Los ciberataques recientes afectaron a diversas entidades importantes en España, incluyendo Redsys, Aena, SEUR, Renfe, LaLiga, Booking, Red.es y la Sede Electrónica de la Agencia Tributaria.",
+      },
+      {
+        q: "¿Cuáles son las novedades que Nothing podría traer al mercado?",
+        a: "Nothing podría expandir su catálogo lanzando un ordenador portátil y un smartphone plegable, buscando innovar en estas categorías de productos.",
+      },
+      {
+        q: "¿Cómo se comparan los modelos de IA Opus 5.6 y Gemini 4 Neon?",
+        a: "Opus 5.6 lidera un ranking general de IA con 65 puntos, pero Gemini 4 Neon destaca por su superioridad en tareas de automatización, lo que lo hace más conveniente para flujos de trabajo específicos.",
+      },
+    ],
+  },
 ];
 
 export default posts;
