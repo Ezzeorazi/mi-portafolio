@@ -1293,6 +1293,32 @@ const posts: Post[] = [
       },
     ],
   },
+  {
+    id: 62,
+    slug: 'noticias-tech-2026-12-30',
+    image: 'images/blog/noticias-tech-2026-12-30.svg',
+    title: "Resumen semanal de tecnología: renovables, seguridad y cine",
+    category: 'Noticias',
+    description: "Analizo las noticias tech del 30 de diciembre de 2026: parques solares municipales, seguridad en apps, polémicas en cine y más.",
+    date: 'Publicado el 30 de diciembre de 2026',
+    ReadingTime: '6 min de lectura',
+    publishedISO: '2026-12-30',
+    content: 'blog/noticias-tech-2026-12-30.html',
+    faq: [
+      {
+        q: "Cómo puede un pueblo pequeño generar ingresos con energía solar",
+        a: "A través de simuladores de ingresos municipales como el de Renovem-nos, los pequeños ayuntamientos pueden calcular el potencial económico de instalar parques solares en su territorio.",
+      },
+      {
+        q: "Qué medidas implementará Snapchat para proteger a los adolescentes",
+        a: "Snapchat acordó pagar 350 millones de dólares e implementar un límite de tiempo diario de 90 minutos, restricciones nocturnas y nuevos controles sobre su feed algorítmico.",
+      },
+      {
+        q: "Por qué Jysk retiró sus duendes decorativos Larvikit",
+        a: "La cadena danesa ordenó su retirada tras detectar la presencia de amianto blanco en su interior, lo que representa un riesgo de exposición para los consumidores.",
+      },
+    ],
+  },
 ];
 
 export default posts;
